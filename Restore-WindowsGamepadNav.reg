@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+; Windows 11 Görev Çubuğu / Başlat / UWP yerel Xbox kontrolcü gezinmesini varsayılana döndürür.
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Input\Settings\ControllerProcessor\ControllerToVKMapping]
+"Enabled"=-

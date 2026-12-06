@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+; Windows 11 Görev Çubuğu / Başlat / UWP içindeki yerel Xbox kontrolcü gezinmesini kapatır.
+; Geri almak için Restore-WindowsGamepadNav.reg dosyasını çalıştırabilirsiniz.
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Input\Settings\ControllerProcessor\ControllerToVKMapping]
+"Enabled"=dword:00000000

@@ -1,0 +1,19 @@
+# Visual Studio / IDE
+.vs/
+*.user
+*.suo
+
+# Derleme çıktıları
+bin/
+obj/
+AppPackages/
+BundleArtifacts/
+UiAccessBin/
+GamepadMouse.Widget/ServiceBin/
+
+# Paket ve sertifika dosyaları
+*.msix
+*.appx
+*.appxbundle
+*.cer
+*.pfx
