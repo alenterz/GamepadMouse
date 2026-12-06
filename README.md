@@ -2,6 +2,22 @@
 
 Windows 10/11 için geliştirilmiş, Xbox Game Bar (`Win + G`) üzerinden açılıp kapatılabilen ve ayarlanabilen iki parçalı **gamepad → fare** uygulaması.
 
+## Hızlı Kurulum (Derleme Gerektirmez)
+
+Visual Studio veya SDK kurmadan doğrudan kullanmak için:
+
+1. **Ön gereksinim:** [.NET 8 Windows Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) kurulu olmalıdır.
+2. Windows **Ayarlar → Sistem → Geliştiriciler için → Geliştirici Modu**'nu **Açık** yapın.
+3. **[Releases/GamepadMouse-v1.0.0-win-x64.zip](Releases/GamepadMouse-v1.0.0-win-x64.zip)** paketini indirin ve bir klasöre çıkarın.
+4. İçindeki **`Kurulum.bat`** dosyasına çift tıklayıp Windows onayını verin:
+   - UWP çalışma zamanı bağımlılıklarını ve Xbox Game Bar **Gamepad Fare** widget'ını otomatik kaydeder.
+   - `uiAccess="true"` destekli imzalı `GamepadMouse.Service.exe` servisini `C:\Program Files\GamepadMouse\` altına kurar, Windows Başlangıç'a ekler ve hemen başlatır.
+5. **`Win + G` → Widget Menüsü → Gamepad Fare** üzerinden kullanmaya başlayın (kaldırmak için **`Kaldir.bat`** yeterlidir).
+
+> **Yalnızca arka plan servisini (Game Bar widget'ı olmadan) denemek isterseniz:** Doğrudan **[Releases/GamepadMouse.Service.exe](Releases/GamepadMouse.Service.exe)** dosyasını indirip çalıştırabilirsiniz (`Start + Back` ile aç/kapat).
+
+---
+
 ## Mimari
 
 1. **`GamepadMouse.Service` (.NET 8, Win32, C#)**
